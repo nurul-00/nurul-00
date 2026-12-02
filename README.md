@@ -1,139 +1,109 @@
+<!--
+  GitHub Profile README
+  Repository: nurul-00/nurul-00
+-->
 
-<h1 align="center">Hi 👋, I'm Md. Nurul Islam</h1>
+<h1 align="center">Hi, I'm Md. Nurul Islam 👋</h1>
 
-<h3 align="center">
-  Flutter App Developer | AI/ML Enthusiast | CSE Student
-</h3>
-
-<p align="center">
-  <img src="profile-banner.png" alt="Md. Nurul Islam - Developer Banner" width="100%" />
-</p>
+<h3 align="center">Flutter Developer | AI & Machine Learning Enthusiast | CSE Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Flutter+App+Developer;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Real-World+Projects" alt="Typing SVG" />
+  <img src="profile-banner.png" alt="Md. Nurul Islam — Developer Banner" width="100%" />
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nurul-00&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-Hello! I'm **Md. Nurul Islam**, a Computer Science and Engineering student at **Daffodil International University (DIU)**, Bangladesh.
-
-I'm passionate about software development, mobile applications, and Artificial Intelligence.
-
-- 🎓 CSE Student at Daffodil International University
-- 📱 Interested in Flutter App Development
-- 🤖 Currently exploring AI and Machine Learning
-- 🐍 Learning Python, NumPy, Pandas and Data Science
-- 💻 Experienced with C, Java and Dart fundamentals
-- 🔬 Interested in AI-based research and practical applications
-- 🚀 Working towards becoming an AI/ML Engineer
-
----
-
-## 🎯 Current Focus
-
-- Python Programming for AI/ML
-- NumPy and Pandas
-- Machine Learning Fundamentals
-- Data Science and Data Analysis
-- Flutter Application Development
-- Building practical software projects
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,java,dart" />
-</p>
-
-### 📱 App Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,firebase" />
-</p>
-
-### 🗄️ Database & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,androidstudio" />
-</p>
-
-### 🤖 AI / ML & Data Science
-
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy,pytorch,sklearn" />
-</p>
-
----
-
-## 📚 Learning Journey
-
-| Area | Current Interest |
-|---|---|
-| Artificial Intelligence | AI Fundamentals |
-| Machine Learning | ML Algorithms |
-| Data Science | NumPy, Pandas |
-| Deep Learning | Neural Networks |
-| Mobile Development | Flutter |
-| Research | Medical Image Classification |
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nurul-00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurul-00&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nurul-00&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nurul-00&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
-</p>
-
----
-
-## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/nurul-00">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://komarev.com/ghpvc/?username=nurul-00&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   </a>
-  <a href="https://www.linkedin.com/in/md-nurul-islam-nof2/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/muhammad.nurul.islam.167">
-    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/1389310791752351886">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <a href="https://github.com/nurul-00?tab=followers">
+    <img src="https://img.shields.io/github/followers/nurul-00?label=Followers&style=flat" alt="GitHub followers" />
   </a>
 </p>
----
 
-<h3 align="center">
-  💙 Learning | Building | Innovating
-</h3>
+## 👨‍💻 About Me
+
+I'm **Md. Nurul Islam**, a Computer Science and Engineering student at **Daffodil International University, Bangladesh**.
+
+I enjoy building mobile applications with Flutter and exploring how Artificial Intelligence and Machine Learning can solve practical problems. I am continuously improving my programming, software engineering, and problem-solving skills through hands-on projects.
+
+- 🎓 CSE undergraduate at Daffodil International University
+- 📱 Building mobile applications with Flutter and Dart
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🐍 Learning Python, data analysis, and ML fundamentals
+- 🔬 Interested in AI research, including medical image classification
+- 🚀 Goal: grow as a software developer and AI/ML engineer
+
+## 🎯 Current Focus
+
+- Flutter application development and clean code practices
+- Python programming for AI/ML
+- NumPy, Pandas, and data analysis
+- Machine Learning fundamentals and model evaluation
+- Practical projects that combine software development and AI
+
+## 🧰 Technologies & Tools
+
+**Programming languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,dart,java,c" alt="Python, Dart, Java and C" />
+</p>
+
+**Mobile development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,firebase,androidstudio" alt="Flutter, Firebase and Android Studio" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" alt="Git, GitHub, VS Code and MySQL" />
+</p>
+
+**Currently learning:** NumPy, Pandas, Machine Learning, Deep Learning, and data science workflows.
+
+## 🚀 Featured Projects
+
+A selection of projects from my learning and development journey:
+
+| Project | What it demonstrates |
+|---|---|
+| [AI Chat & Image Generator](https://github.com/nurul-00/AI_CHAT_IMAGE_APP) | Flutter, AI API integration, chat, and image generation |
+| [Real-Time Location Tracker](https://github.com/nurul-00/Location_Tracker_App) | Flutter, Google Maps, Geolocator, and route tracking |
+| [Recipe Book App](https://github.com/nurul-00/Recipe_Book_App) | Flutter, REST API integration, and saved recipes |
+| [Cricket Live Score](https://github.com/nurul-00/Cricket_Live_Score) | Flutter and Firebase-based application development |
+| [Disease Detection System](https://github.com/nurul-00/OOP-Project-Disease-Detection-System-) | Academic software project and an introduction to a healthcare problem |
+
+More projects are available in my [repositories](https://github.com/nurul-00?tab=repositories).
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <i>"Consistency is the key to growth."</i>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nurul-00&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurul-00&layout=compact&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nurul-00&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/nurul-00">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/md-nurul-islam-nof2/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.facebook.com/muhammad.nurul.islam.167">
+    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Learning continuously. Building thoughtfully. Growing every day.</b>
 </p>
