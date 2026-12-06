@@ -1,10 +1,6 @@
-<!--
-  GitHub Profile README
-  Repository: nurul-00/nurul-00
--->
+<!-- GitHub profile README for nurul-00 -->
 
 <h1 align="center">Hi, I'm Md. Nurul Islam 👋</h1>
-
 <h3 align="center">Flutter Developer | AI & Machine Learning Enthusiast | CSE Student</h3>
 
 <p align="center">
@@ -20,7 +16,7 @@
   </a>
 </p>
 
-## 👨‍💻 About Me
+## About Me
 
 I'm **Md. Nurul Islam**, a Computer Science and Engineering student at **Daffodil International University, Bangladesh**.
 
@@ -33,15 +29,16 @@ I enjoy building mobile applications with Flutter and exploring how Artificial I
 - 🔬 Interested in AI research, including medical image classification
 - 🚀 Goal: grow as a software developer and AI/ML engineer
 
-## 🎯 Current Focus
+## Current Focus
 
 - Flutter application development and clean code practices
 - Python programming for AI/ML
 - NumPy, Pandas, and data analysis
 - Machine Learning fundamentals and model evaluation
+- Secure backend development with FastAPI
 - Practical projects that combine software development and AI
 
-## 🧰 Technologies & Tools
+## Technologies & Tools
 
 **Programming languages**
 
@@ -63,21 +60,22 @@ I enjoy building mobile applications with Flutter and exploring how Artificial I
 
 **Currently learning:** NumPy, Pandas, Machine Learning, Deep Learning, and data science workflows.
 
-## 🚀 Featured Projects
+## Featured Projects
 
-A selection of projects from my learning and development journey:
-
-| Project | What it demonstrates |
+| Project | Technologies / Focus |
 |---|---|
-| [AI Chat & Image Generator](https://github.com/nurul-00/AI_CHAT_IMAGE_APP) | Flutter, AI API integration, chat, and image generation |
-| [Real-Time Location Tracker](https://github.com/nurul-00/Location_Tracker_App) | Flutter, Google Maps, Geolocator, and route tracking |
-| [Recipe Book App](https://github.com/nurul-00/Recipe_Book_App) | Flutter, REST API integration, and saved recipes |
-| [Cricket Live Score](https://github.com/nurul-00/Cricket_Live_Score) | Flutter and Firebase-based application development |
-| [Disease Detection System](https://github.com/nurul-00/OOP-Project-Disease-Detection-System-) | Academic software project and an introduction to a healthcare problem |
+| [AI Chat & Image Generator](https://github.com/nurul-00/AI_CHAT_IMAGE_APP) | Flutter, FastAPI, OpenRouter, AI chat and image-generation API integration |
+| [CRAFTY_BAY](https://github.com/nurul-00/CRAFTY_BAY) | Flutter, Firebase, feature-oriented application structure |
+| [Expense Tracker](https://github.com/nurul-00/Expense_Tracker_App) | Flutter, Provider, MVVM-style structure, local persistence |
+| [Weather App](https://github.com/nurul-00/weather_app) | Flutter, Riverpod, Open-Meteo API |
+| [Location Tracker](https://github.com/nurul-00/Location_Tracker_App) | Flutter, Google Maps, Geolocator |
+| [Recipe Book App](https://github.com/nurul-00/Recipe_Book_App) | Flutter and recipe API integration |
+| [Cricket Live Score](https://github.com/nurul-00/Cricket_Live_Score) | Flutter and Firebase dependencies |
+| [Disease Detection System](https://github.com/nurul-00/OOP-Project-Disease-Detection-System-) | Java and object-oriented programming academic project |
 
-More projects are available in my [repositories](https://github.com/nurul-00?tab=repositories).
+More projects are available in my [GitHub repositories](https://github.com/nurul-00?tab=repositories).
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=nurul-00&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
@@ -88,7 +86,7 @@ More projects are available in my [repositories](https://github.com/nurul-00?tab
   <img src="https://streak-stats.demolab.com?user=nurul-00&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://github.com/nurul-00">
